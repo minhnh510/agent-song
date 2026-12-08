@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "3.2",
+  "contentMode": "noctimile-night-drive",
+  "designRevision": "V4-readable-telemetry",
+  "brand": "ARTIST",
+  "officialLabel": "OFFICIAL AUDIO",
+  "trackTitle": "Track Title",
+  "titleLines": [
+    "TRACK",
+    "TITLE"
+  ],
+  "cityLine": "Night Drive",
+  "genres": [
+    "Synthwave",
+    "Electronic",
+    "City Lights"
+  ],
+  "duration": 172.4,
+  "fps": 30,
+  "render": {
+    "engine": "browser-frame-fft",
+    "analysisFps": 30,
+    "renderFps": 30,
+    "frameGeneration": "none",
+    "dynamicRenderScale": 1.0,
+    "interpolation": false
+  },
+  "backgrounds": {
+    "landscape": "assets/background-landscape.png",
+    "portrait": "assets/background-portrait.png"
+  },
+  "branding": {
+    "watermark": "assets/watermark.png",
+    "centerLogo": "assets/watermark.png",
+    "qrSignature": "assets/qr-signature.png",
+    "youtubeUrl": null,
+    "qrOutroSeconds": 0
+  },
+  "title": {
+    "style": "two-tier",
+    "heroWord": "last",
+    "glow": "single-blurred-mask",
+    "preset": "brush-glitch-neon-readable-demi-italic",
+    "weight": 700,
+    "italic": true,
+    "glitch": "accent-only"
+  },
+  "analyzer": {
+    "preset": "neon-energy-ring-strong-cinematic",
+    "bands": 192,
+    "frequencyHz": {
+      "bass": [
+        35,
+        180
+      ],
+      "main": [
+        120,
+        6500
+      ],
+      "treble": [
+        3500,
+        15000
+      ]
+    },
+    "temporalBlendFrames": 3,
+    "spatialAverageBands": 4,
+    "logoGapPx": [
+      12,
+      16
+    ],
+    "horizontalPeakPx": [
+      90,
+      105
+    ],
+    "verticalPeakPx": [
+      55,
+      65
+    ],
+    "bassScale": [
+      1.0,
+      1.08
+    ],
+    "layers": [
+      "core",
+      "hot-edge",
+      "trail",
+      "shockwave"
+    ]
+  },
+  "motion": {
+    "roadLights": false,
+    "backgroundDrift": 0.002,
+    "backgroundScale": 1.006
+  },
+  "lyrics": {
+    "sectionLabels": "removed",
+    "maxSimultaneousLines": 1,
+    "preRollSeconds": 0.04,
+    "postRollSeconds": 0.16,
+    "nextRawStartGapSeconds": 0.06
+  },
+  "progress": {
+    "preset": "neon-telemetry-label-free",
+    "showLiteralLabels": false,
+    "showStartTime": true,
+    "showCurrentTotalChip": true,
+    "showEndTime": true,
+    "marker": "diamond"
+  }
+}

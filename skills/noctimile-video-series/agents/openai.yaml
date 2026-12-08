@@ -1,0 +1,4 @@
+interface:
+  display_name: "NOCTIMILE Video Series"
+  short_description: "Tạo Hot Master và music video full track"
+  default_prompt: "Dùng $noctimile-video-series để tạo Hot Master, canh lời và dựng lyric video ngang lẫn dọc cho bài mình gửi."

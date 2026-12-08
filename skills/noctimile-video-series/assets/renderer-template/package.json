@@ -1,0 +1,10 @@
+{
+  "name": "noctimile-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "audiomotion-analyzer": "4.5.4",
+    "puppeteer-core": "25.3.0"
+  }
+}
