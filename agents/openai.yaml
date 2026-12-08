@@ -1,0 +1,3 @@
+interface:
+  display_name: "Làm nhạc với agent"
+  short_description: "Viết brief, tạo nhạc và dựng video hướng dẫn"
